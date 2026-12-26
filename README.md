@@ -227,20 +227,9 @@ The model correctly identified 1,259 actual purchasers out of 1,296 purchasers i
 
 7. **Continuous Monitoring:** Regularly monitor model performance using new customer data and retrain the model when customer behaviour changes.
 
-## 8. How to Use the Model
+## 8. How to Use Analysis File
 
 The trained Logistic Regression model can be used to estimate the probability of a customer making a purchase.
-
-The prediction workflow is:
-
-1. Collect the customer's demographic and shopping behaviour information.
-2. Prepare the input data using the same selected features.
-3. Apply the previously fitted missing-value imputers.
-4. Apply the previously fitted One-Hot Encoder.
-5. Apply the previously fitted StandardScaler.
-6. Combine the processed features in the same order used during model training.
-7. Generate purchase probability using the trained Logistic Regression model.
-8. Apply the selected 0.40 classification threshold.
 
 **Decision Rule:**
 
@@ -248,6 +237,22 @@ The prediction workflow is:
 - Probability below 0.40 → No Purchase (0).
 
 This approach can help an e-commerce business identify customers who may be more likely to purchase.
+
+**Sections Details Of this file:**  
+- Objective 1:Understand the e-commerce dataset and perform exploratory data analysis.
+- Objective 2:Perform data preprocessing, including missing value treatment, outlier handling, categorical encoding, and feature scaling.
+- Objective 3 :Develop a Logistic Regression model to predict customer purchase behaviour.
+- Objective 4 :Evaluate model performance and predict purchase decisions for new customers.
+-  Business Outcomes:
+   1. Step 1:Interpret Logistic Regression coefficients     
+   2. Step 2: New Customer Purchase Prediction    
+   3. Step 3: Real-world campaign validation.    
+- Final Project Goal
+
+
+
+
+
 
 ## 9. Limitations
 
